@@ -13,7 +13,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 from pathlib import Path
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
+    "http://localhost:5174",
 ]
 
 
@@ -87,8 +87,12 @@ WSGI_APPLICATION = 'auth_backend.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'auth_backend',
+        'USER':'postgres',
+        'PASSWORD':'aleemakp',
+        'HOST':'localhost',
+        'PORT':'5432',
     }
 }
 

@@ -15,12 +15,9 @@ const Login = () => {
     e.preventDefault();
 
     try {
-      const response = await axios.post(
-        "http://127.0.0.1:8000/api/users/login/",  // login endpoint
-        formData,
-        { headers: { "Content-Type": "application/json" } }
-      );
-
+     const response = await axios.post("http://127.0.0.1:8000/api/users/login/", formData, {
+  headers: { "Content-Type": "application/json" }
+});
       // Save token if using JWT, else skip
       // localStorage.setItem("access_token", response.data.access);
 

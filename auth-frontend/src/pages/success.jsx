@@ -1,18 +1,15 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { useNavigate } from "react-router-dom";
 
 const Success = () => {
   const navigate = useNavigate();
-
-  useEffect(() => {
-    const timer = setTimeout(() => navigate("/login"), 2000);
-    return () => clearTimeout(timer);
-  }, [navigate]);
-
   return (
-    <div style={{ display: "flex", justifyContent: "center", alignItems: "center", minHeight: "100vh", flexDirection: "column", backgroundColor: "#f5f5f5" }}>
-      <h2>Registration Successful!</h2>
-      <p>Redirecting to login page...</p>
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h2>Login Successful!</h2>
+      <p>Welcome to your dashboard.</p>
+      <button onClick={() => navigate("/")} style={{ padding: "10px 20px", marginTop: "20px" }}>
+        Go Home
+      </button>
     </div>
   );
 };
